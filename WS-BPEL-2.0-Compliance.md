@@ -8,40 +8,40 @@ Compliance with the static-analysis requirements are covered here.
 
 ## \<reply\>
 
-## <invoke>
+## \<invoke\>
 
-## <assign>
+## \<assign\>
 
-## <throw>
+## \<throw\>
 
-## <exit>
+## \<exit\>
 
-## <wait>
+## \<wait\>
 
-## <empty>
+## \<empty\>
 
-## <sequence>
+## \<sequence\>
 
-## <if>
+## \<if\>
 
-## <while>
+## \<while\>
 
-## <repeatUntil>
+## \<repeatUntil\>
 
-## <forEach>
+## \<forEach\>
 
-## <pick>
+## \<pick\>
 
-## <flow>
+## \<flow\>
 
-## <scope>
+## \<scope\>
 
-## <compensate>
+## \<compensate\>
 
-## <compensateScope>
+## \<compensateScope\>
 
-## <rethrow>
+## \<rethrow\>
 
-## <validate>
+## \<validate\>
 
-## <extensionActivity>
+## \<extensionActivity\>
