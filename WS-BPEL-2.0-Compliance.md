@@ -4,9 +4,9 @@ This page provides details on compliance with the [WS-BPEL 2.0 specification](ht
 
 Compliance with the static-analysis requirements are covered here.
 
-## <receive>
+## \<receive\>
 
-## <reply>
+## \<reply\>
 
 ## <invoke>
 
